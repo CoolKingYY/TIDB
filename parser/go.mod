@@ -11,7 +11,7 @@ require (
 	github.com/stretchr/testify v1.8.4
 	go.uber.org/goleak v1.2.0
 	go.uber.org/zap v1.25.0
-	golang.org/x/text v0.12.0
+	golang.org/x/text v0.36.0
 	modernc.org/parser v1.1.0
 	modernc.org/y v1.0.9
 )
@@ -31,4 +31,4 @@ require (
 	modernc.org/strutil v1.2.0 // indirect
 )
 
-go 1.18
+go 1.25.0
